@@ -10,6 +10,11 @@ A powerful Next.js application for creating stunning SVG gradient backgrounds wi
 - **API Integration**: Generate gradients programmatically via REST API
 - **SVG Export**: Download your creations as high-quality SVG files
 - **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Color Wheel Interface**: Intuitive color selection with interactive color wheel
+- **Dual Mode Selection**: 
+  - **Free Mode**: Full control over individual colors
+  - **Smart Mode**: AI-powered color recommendations based on HSL color harmony
+- **Smart Color Harmony**: Automatic gradient generation using analog, complementary, triadic, split-complementary, and monochromatic color schemes
 
 ## Getting Started
 
@@ -22,6 +27,26 @@ Run the Next.js development server:
 ```bash
 npm run dev
 # or similar package manager command
+```
+
+## Testing
+
+Run the test suite using Vitest:
+
+```bash
+npm run test:run
+```
+
+Or run tests in watch mode for development:
+
+```bash
+npm run test
+```
+
+For interactive test UI:
+
+```bash
+npm run test:ui
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
